@@ -26,7 +26,6 @@ Free dynamic campaign generator for IL-2 Sturmovik: Korea, with historically gro
 
 ~
 
-It looks like only a "~" came through. Did you mean to send something else? If you'd like changes to the GitHub description, such as a different length, a different tone, or adding screenshots or install steps, just tell me.
 
 
 Installation
